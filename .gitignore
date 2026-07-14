@@ -1,0 +1,29 @@
+# Environment
+.env
+config.env
+
+# Python
+__pycache__/
+*.pyc
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

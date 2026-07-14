@@ -1,0 +1,40 @@
+streamlit>=1.36.0
+
+# LangChain
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-openai>=0.3.0
+langchain-text-splitters>=0.3.0
+
+# LangGraph
+langgraph>=0.2.30
+
+# OpenAI
+openai>=1.50.0
+
+# Vector Store
+faiss-cpu>=1.8.0
+
+# PDF Processing
+pypdf>=5.0.0
+
+# Data Processing
+pandas>=2.2.2
+numpy>=1.26.4
+
+# Environment Variables
+python-dotenv>=1.0.1
+
+# Database
+aiosqlite>=0.20.0
+
+# HTTP Requests
+requests>=2.32.3
+
+# Validation
+pydantic>=2.9.0
+
+# Optional Web Search
+duckduckgo-search>=7.5.0
+ddgs>=9.0.0
